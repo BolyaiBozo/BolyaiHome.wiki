@@ -20,10 +20,10 @@ A környezeti és biztonsági adatok gyűjtését dedikált, elemes és hálóza
 ### Zigbee2MQTT Adminisztrációs Felület
 A ZigBee hálózat topológiája és a regisztrált eszközök listája közvetlenül a webes felületen felügyelhető:
 
-![Zigbee2MQTT Eszközök](../zigbee2mqtt/zigbee2mqtt_devices.png)
+![Zigbee2MQTT Eszközök](../blob/main/zigbee2mqtt/zigbee2mqtt_devices.png)
 *1. ábra: A párosított ZigBee eszközök listája a Zigbee2MQTT felületén*
 
-![Zigbee2MQTT Főoldal](../zigbee2mqtt/zigbee2mqtt_main.png)
+![Zigbee2MQTT Főoldal](../blob/main/zigbee2mqtt/zigbee2mqtt_main.png)
 *2. ábra: Zigbee2MQTT irányítópult és koordinátor állapot*
 
 ---
@@ -47,7 +47,7 @@ A dedikált `BolyaiHome` Wi-Fi hálózatra kapcsolódó, önálló logikával fe
 
 ### 💡 iLamp – Nagyáramú Intelligens LED Vezérlő
 Dedikált PWM meghajtó világítási körök fokozatmentes fényerő- és színszabályozásához.
-* **Részletes dokumentáció:** [iLamp Felhasználói Útmutató (PDF)](../doc/iLamp_felhasznaloi_utm.pdf)
+* **Részletes dokumentáció:** [iLamp Felhasználói Útmutató (PDF)](../blob/main/doc/iLamp_felhasznaloi_utm.pdf)
 
 **Főbb funkciók:**
 * **$2 \times 3$ csatornás PWM meghajtás:** Robusztus, csatornánként akár $60\,\text{V} \,@\, 40\,\text{A}$ terhelhetőségű teljesítmény-fokozat.
