@@ -1,5 +1,3 @@
----
-
 <p align="center">
   <sub>
     <strong>BolyaiHome Demonstrációs Rendszer</strong> • BMSzC Bolyai János Műszaki Technikum és kollégium<br>
