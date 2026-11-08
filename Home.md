@@ -77,13 +77,15 @@ A bemutató panel egy független helyi Wi-Fi / RJ45 útválasztón keresztül ü
 * **Nextion 3.5" HMI TFT kijelző:**
   * Falra szerelhető, érintőképernyős helyi SCADA vezérlőterminál, valós idejű állapotkijelzéssel és direkt beavatkozási lehetőséggel.
 
-### Megjelenítés és HMI
+---
+
+## 5. Megjelenítés és HMI SCADA
 [SCADA](SCADA)
 * **Fali iPad terminál:** Dedikált megjelenítő, amely igény szerint a **Node-RED Dashboard** felületét vagy a projekt koncepciójához tartozó **Okostükör (MagicMirror)** interfészt jeleníti meg.
 
 ---
 
-## 🚀 5. Nyitott bővítési pontok (Diákprojektek)
+## 🚀 6. Nyitott bővítési pontok (Diákprojektek)
 [Projects](Projects)
 
 A panel moduláris felépítése szándékosan teret hagy az önálló hallgatói fejlesztéseknek és vizsgamunkáknak:
