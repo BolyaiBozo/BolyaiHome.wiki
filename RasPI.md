@@ -46,10 +46,15 @@ Könnyűsúlyú, aszinkron pub/sub üzenetközvetítő kiszolgáló. Ez biztosí
 ---
 
 ### 🐝 Zigbee2MQTT
-Átjáró szolgáltatás, amely a csatlakoztatott ZigBee koordinátort kezeli. A beérkező ZigBee csomagokat (SNZB-04 ablaknyitás, SNZB-03 mozgás, gombok, Arteco szonda) emberi fogyasztásra alkalmas JSON formátumú MQTT topikokká alakítja és viszont.
+Átjáró szolgáltatás, amely a csatlakoztatott ZigBee koordinátort kezeli. A beérkező ZigBee csomagokat (SNZB-04 ablaknyitás, SNZB-03 mozgás, gombok, Arteco szonda) emberi fogyasztásra alkalmas JSON formátumú MQTT topikokká alakítja és viszont. A koordinátor és a párosított eszközök kezeléséhez egy dedikált beépített webes felülettel (frontend) is rendelkezik.
 
+> 🌐 **Webes felület:** `http://192.168.1.101:8080/`  
 > ⚙️ **Konfigurációs kiegészítés:**  
-> A `/opt/zigbee2mqtt/data/configuration.yaml` állományban a használt soros port (`port: /dev/ttyACM0` vagy USB koordinátor azonosító) és az engedélyezett csatlakozási ablak (`permit_join`) van rögzítve.
+> A `/opt/zigbee2mqtt/data/configuration.yaml` állományban a használt soros port (`port: /dev/ttyACM0`) és a webes felület engedélyezése található:
+> ```yaml
+> frontend:
+>   port: 8080
+> ```
 
 ---
 
@@ -62,10 +67,21 @@ Robusztus relációs adatbázis-szerver (SQL). Felelős a mérési adatok (fesz�
 ---
 
 ### 🌐 Apache2
-Nagy teljesítményű HTTP webszerver, amely a rendszer dokumentációját, helyi segédprogramjait és az adatbázis-kezelő felületet szolgálja ki a helyi alhálózaton.
+Nagy teljesítményű HTTP webszerver, amely a rendszer helyi segédprogramjait, a phpMyAdmin felületet, valamint a beléptető rendszer adminisztrációs felületét szolgálja ki.
+
+* **RFID Beléptető Rendszer Admin:** A webes felület, ahol az engedélyezett RFID kártyák/tagek, jogosultságok és a be/kilépési naplók közvetlenül böngészőből menedzselhetők (`http://192.168.1.101/admin/`).
+* **phpMyAdmin elérés:** Az adatbázis közvetlen felügyelete a `http://192.168.1.101/phpmyadmin` címen.
 
 > ⚙️ **Konfigurációs kiegészítés:**  
-> Virtuális gazdagépek (VirtualHost) beállítása és modulok (`rewrite`, `php`) aktiválása a helyi eléréshez.
+> Virtuális gazdagépek (VirtualHost) vagy Alias beállítások a `/etc/apache2/sites-available/` könyvtárban az `/admin/` gyökérkönyvtárának és PHP futtatási jogosultságainak konfigurálásához:
+> ```apache
+> Alias /admin /var/www/admin
+> <Directory /var/www/admin>
+>     Options Indexes FollowSymLinks
+>     AllowOverride All
+>     Require all granted
+> </Directory>
+> ```
 
 ---
 
