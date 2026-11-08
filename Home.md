@@ -96,3 +96,5 @@ A panel moduláris felépítése szándékosan teret hagy az önálló hallgató
 * **Motoros függönymozgató:** Helyi mikrokontrolleres léptetőmotoros modul beillesztése a fénymérési és napszaklogikákba.
 
 *A projekthez kapcsolódó infografikák és szemléltető poszterek a tantermi és kiállítási bemutatókhoz a tároló `posters/` mappájában találhatók.*
+
+*A projekt készítése AI (Gemini Pro) használatával készült, kifejezetten kísérleti, - tapasztalat szerzési célból.* 
