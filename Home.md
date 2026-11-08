@@ -6,6 +6,7 @@ Ez a wiki a rendszer teljes műszaki, szoftveres és hálózati dokumentációj�
 
 ---
 # BolyaiHome – Rendszerarchitektúra és Bemutató Panel
+[Rendszer](Rendszer)
 
 A **BolyaiHome** bemutatófal egy működő okosotthon- és épületautomatizálási tesztkörnyezet, amely a gyakorlatban szemlélteti a heterogén hálózatok (Wi-Fi, ZigBee, Modbus, soros vonal), az ipari jellegű energiamenedzsment, valamint a helyi szerverkörnyezet integrációját.
 
@@ -25,6 +26,7 @@ A 230 V-os hálózati betáplálást és felügyeletét egy moduláris **Sonoff 
 ---
 
 ## 🧠 2. Központi vezérlés és szerverkörnyezet
+[RasPi](RasPI)
 
 A rendszer magját egy dedikált **Raspberry Pi 5** adja:
 
@@ -60,6 +62,7 @@ A bemutató panel egy független helyi Wi-Fi / RJ45 útválasztón keresztül ü
 ---
 
 ## 📡 4. Szenzorhálózat és perifériák
+[IoT](IoT)
 
 ### ZigBee alhálózat (Zigbee2MQTT integrációval)
 * **Sonoff SNZB-04:** Ablaknyitás-érzékelő (Reed-relé)
@@ -75,11 +78,13 @@ A bemutató panel egy független helyi Wi-Fi / RJ45 útválasztón keresztül ü
   * Falra szerelhető, érintőképernyős helyi SCADA vezérlőterminál, valós idejű állapotkijelzéssel és direkt beavatkozási lehetőséggel.
 
 ### Megjelenítés és HMI
+[SCADA](SCADA)
 * **Fali iPad terminál:** Dedikált megjelenítő, amely igény szerint a **Node-RED Dashboard** felületét vagy a projekt koncepciójához tartozó **Okostükör (MagicMirror)** interfészt jeleníti meg.
 
 ---
 
 ## 🚀 5. Nyitott bővítési pontok (Diákprojektek)
+[Projects](Projects)
 
 A panel moduláris felépítése szándékosan teret hagy az önálló hallgatói fejlesztéseknek és vizsgamunkáknak:
 
