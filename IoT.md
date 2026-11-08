@@ -20,10 +20,10 @@ A környezeti és biztonsági adatok gyűjtését dedikált, elemes és hálóza
 ### Zigbee2MQTT Adminisztrációs Felület
 A ZigBee hálózat topológiája és a regisztrált eszközök listája közvetlenül a webes felületen felügyelhető:
 
-[Zigbee2MQTT Főoldal](../raw/main/zigbee2mqtt/zigbee2mqtt_main.png)
+![Zigbee2MQTT Főoldal](../raw/main/zigbee2mqtt/zigbee2mqtt_main.png)
 *1. ábra: Zigbee2MQTT irányítópult és koordinátor állapot*
 
-[Zigbee2MQTT Eszközök](../raw/main/zigbee2mqtt/zigbee2mqtt_devices.png)
+![Zigbee2MQTT Eszközök](../raw/main/zigbee2mqtt/zigbee2mqtt_devices.png)
 *2. ábra: A párosított ZigBee eszközök listája a Zigbee2MQTT felületén*
 
 ---
