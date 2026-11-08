@@ -17,13 +17,13 @@ A Node-RED beépített műszerfala a dedikált Wi-Fi hálózaton keresztül érh
 
 ### Rendszerképek
 
-![Node-RED Dashboard Áttekintés](../raw/main/scada/nodered_dashboard_main.png)  
+![Node-RED Dashboard Áttekintés](../raw/main/nodered/BolyaiHome_NodeRed-Dashboard-Home.png)  
 *1. ábra: A Node-RED Dashboard kezelői főoldala*
 
-![Node-RED SPM Teljesítménymérő Felület](../raw/main/scada/nodered_dashboard_spm.png)  
+![Node-RED SPM Teljesítménymérő Felület](../raw/main/nodered/BolyaiHome_NodeRed-Dashboard-Set)  
 *2. ábra: Részletes SPM energiamonitorozó és beállító felület*
 
-![Node-RED Rendszerdiagnosztika](../raw/main/scada/nodered_dashboard_settings.png)  
+![Node-RED Rendszerdiagnosztika](../raw/main/nodered/BolyaiHome_NodeRed-Dashboard-Config.png)  
 *3. ábra: Beállítások és periféria-felügyeleti nézet*
 
 ---
