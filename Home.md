@@ -9,7 +9,8 @@ Ez a wiki a rendszer teljes műszaki, szoftveres és hálózati dokumentációj�
 
 A **BolyaiHome** bemutatófal egy működő okosotthon- és épületautomatizálási tesztkörnyezet, amely a gyakorlatban szemlélteti a heterogén hálózatok (Wi-Fi, ZigBee, Modbus, soros vonal), az ipari jellegű energiamenedzsment, valamint a helyi szerverkörnyezet integrációját.
 
----![BolyaiHome](doc/BolyaiHome-system.webp)
+![BolyaiHome](./doc/BolyaiHome-system.webp)
+---
 
 ## ⚡ 1. Erősáramú hálózat és energiamenedzsment (230 V)
 
