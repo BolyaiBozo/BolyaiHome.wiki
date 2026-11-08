@@ -52,4 +52,6 @@ A központi **SPM-Main** és a relés **SPM-4Relay** modulok egymás között sz
 
 ---
 
+*A jelenlegi rendszerben a fogyasztókat 75W-os izzók reprezentálják.
+
 [⬅️ Vissza a Kezdőlapra](Home) | [Tovább a Rendszerarchitektúrához ➡️](Architecture)
