@@ -2,8 +2,8 @@
 
 * [[Home]]
 * [[Power and Enclosure|Power]]
-* [[Raspberry Pi 5|Raspberry Pi]]
-* [[IoT Network]]
+* [[Raspberry Pi 5|RasPI]]
+* [[IoT Network|IoT]]
 * [[SCADA]]
 * [[Projects]]
 
