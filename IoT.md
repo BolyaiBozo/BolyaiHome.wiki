@@ -75,7 +75,7 @@ A rendszer saját fejlesztésű, univerzális mikrovezérlős vezérlőkártyáj
 ---
 
 ### 🖥️ Nextion 3.5" HMI Kijelző
-Falra szerelhető, intelligens TFT érintőkijelző, amely közvetlen soros vonali kapcsolaton kommunikál a Raspberry Pi-vel.
+Falra szerelhető, intelligens TFT érintőkijelző, amely közvetlen soros vonali kapcsolaton kommunikál a Raspberry Pi-vel. (később wifi-s lesz)
 * A rendszer dedikált, helyi **SCADA vezérlőpultjaként** üzemel (világítás, fűtés, zár és riasztási állapotok felügyelete).
 * *Részletes felépítés, protokoll és változóleírás:* Lásd a [[SCADA]] oldalt.
 
