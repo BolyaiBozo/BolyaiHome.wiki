@@ -34,7 +34,7 @@ A dedikált `BolyaiHome` Wi-Fi hálózatra kapcsolódó, önálló logikával fe
 
 ### 🚪 iDoor – Intelligens RFID Beléptető és Környezetérzékelő Modul
 Önálló működésre képes intelligens ajtókezelő elektronika.
-* **Részletes dokumentáció:** [iDoor Felhasználói Útmutató (PDF)](../../blob/main/doc/RFIDBLOCK_felhasznaloi_utm.pdf)
+* **Részletes dokumentáció:** [iDoor Felhasználói Útmutató (PDF)](../BolyaiHome/blob/main/doc/RFIDBLOCK_felhasznaloi_utm.pdf)
 
 **Főbb funkciók:**
 * **Helyi autonóm döntéshozatal:** Akár 15 db RFID azonosítót képes közvetlenül a belső memóriájában tárolni; hálózati kapcsolat megszakadása esetén is önállóan kinyitja a csatlakoztatott zárat.
