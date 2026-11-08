@@ -1,4 +1,4 @@
-# Üdvözöl a BolyaiHome Tudásbázisban!
+# A BolyaiHome Tudásbázisa
 
 A **BolyaiHome** projekt a szakmai oktatásban tanított technológiák – köztük a Linux rendszeradminisztráció, Raspberry Pi alapú beágyazott rendszerek, Node-RED folyamatvezérlés és SQL adatbázis-kezelés – gyakorlati, valós környezetbeli alkalmazhatóságát demonstrálja.
 
