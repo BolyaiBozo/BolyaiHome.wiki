@@ -1,0 +1,1 @@
+Copyright (c) 2026 Bozó Balázs - BMSzC Bolyai János Műszaki Technikum és Kollégium (oktatási és demonstrációs célú projekt) - v1.0 • Funkcionális demonstrációs állapot
