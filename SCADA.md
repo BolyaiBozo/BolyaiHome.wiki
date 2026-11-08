@@ -6,6 +6,14 @@ A **BolyaiHome** projektben a SCADA réteg két egymást kiegészítő szinten v
 1. **Webes / Hálózati Dashboard (Node-RED):** Távoli, böngészőből vagy tabletről (iPad) elérhető teljes körű felügyeleti és diagnosztikai felület.
 2. **Helyi Érintőkijelzős HMI (Nextion):** Falra szerelhető, önálló grafikus processzorral szerelt dedikált kezelőpult közvetlen fizikai hozzáféréshez.
 
+A **SCADA** (*Supervisory Control and Data Acquisition*) rendszerek feladata az ipari és épületautomatizálási folyamatok valós idejű monitorozása, a beérkező adatok vizuális megjelenítése és a közvetlen beavatkozás (vezérlés) biztosítása.
+
+A **BolyaiHome** projektben a SCADA és vizualizációs réteg három egymást kiegészítő szinten valósul meg:
+
+1. **[Webes / Hálózati Dashboard (Node-RED)](#1-webes-hmi-node-red-dashboard):** Távoli, böngészőből vagy tabletről (iPad) elérhető teljes körű felügyeleti és diagnosztikai felület.
+2. **[Helyi Érintőkijelzős HMI (Nextion)](#2-helyi-kezelőpult-nextion-35-hmi):** Falra szerelhető, önálló grafikus processzorral szerelt dedikált kezelőpult közvetlen fizikai hozzáféréshez és beavatkozáshoz.
+3. **[Környezeti Információs Felület (SmartMirror)](#3-információs-felület-okostükör-smartmirror):** Diszkrét, lakótérbe integrált okostükör-megjelenítő, amely passzív információs csatornaként közvetíti a helyi telemetriai adatokat, környezeti állapotokat, naptárat és az időjárási áttekintést anélkül, hogy manuális kezelést igényelne.
+
 ---
 
 ## 🌐 1. Webes HMI: Node-RED Dashboard
