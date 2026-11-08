@@ -143,7 +143,7 @@ Szabadon konfigurálható beágyazási terület, ahová a felhasználó tetszől
 * Diszkrét kép- és grafikamegjelenítő modul.
 * Előre feltöltött képek, iskolai infografikák vagy családi fotók diavetítése üresjárati időszakokban.
 
-![SmartMirorr](../raw/main/mirror/mirror.png)  
+![SmartMirorr](../raw/main/mirror/mirorr.png)  
 *9. ábra: Okostükör - SmartMirror*
 
 ---
