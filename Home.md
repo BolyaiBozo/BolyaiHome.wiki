@@ -93,6 +93,6 @@ A panel moduláris felépítése szándékosan teret hagy az önálló hallgató
 * **Valódi öntözőrendszer kiépítése:** Az Arteco talajszonda adatainak felhasználásával mágnesszelepek és szivattyúk automatikus vezérlése.
 * **ESP32 környezeti levegőminőség-mérő:** $CO_2$-, VOC- és finompor- (PM2.5/PM10) érzékelő csomópont tervezése és integrálása MQTT-n.
 * **AI-alapú videóelemzés:** Az ESP32-CAM képfolyamának valós idejű feldolgozása a Raspberry Pi 5 Hailo-10H neurális gyorsítóján (pl. arcfelismerés, behatolásérzékelés).
-* **Motoros függönymozgató:** Helyi mikrokontrolleres léptetőmotoros modul beillesztése a fénymérési és napszaklogikákba.![alt](url)
+* **Motoros függönymozgató:** Helyi mikrokontrolleres léptetőmotoros modul beillesztése a fénymérési és napszaklogikákba.
 
 *A projekthez kapcsolódó infografikák és szemléltető poszterek a tantermi és kiállítási bemutatókhoz a tároló `posters/` mappájában találhatók.*
