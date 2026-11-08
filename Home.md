@@ -21,7 +21,7 @@ A 230 V-os hálózati betáplálást és felügyeletét egy moduláris **Sonoff 
   * Csatornánkénti funkciók: távoli ki/be kapcsolás, pillanatnyi feszültség (V), áram (A) és teljesítmény (W/kWh) mérése.
 * **Fogyasztók:** A 4 relé kimenetére csatornánként 1-1 db **75 W-os izzó** kapcsolódik műterhelésként, valós idejű áram- és fogyasztásmérést biztosítva a SCADA és dashboard felületeken.
 
-[Power](url)
+[Power](/power)
 ---
 
 ## 🧠 2. Központi vezérlés és szerverkörnyezet
