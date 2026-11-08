@@ -104,4 +104,48 @@ A beléptetés és az épületvédelmi szintek központi felülete.
 
 ---
 
+## 🪞 3. Információs Felület: Okostükör (SmartMirror)
+
+A klasszikus SCADA és diszpécseri kezelőfelületeken túl a **BolyaiHome** rendszer része egy diszkrét, lakókörnyezetbe szervesen illeszkedő vizuális információs csatorna: az **Okostükör** modul.
+
+### Az Okostükör koncepció
+Az eredeti okostükör elgondolás lényege egy féligáteresztő tükör (spy mirror vagy detektívtükör) és egy mögé épített, nagy kontrasztú kijelző párosítása. A felület kikapcsolt pixelei teljesen feketék maradnak – így ott a felület hagyományos fali tükörként veri vissza a fényt –, míg a fehér vagy világos grafikai elemek átvilágítanak az üvegen. A koncepció célja, hogy a lakásban élők anélkül jussanak hozzá a legfontosabb napi információkhoz és lakásállapotokhoz a reggeli készülődés közben, hogy telefont vagy fizikai gombokat kellene nyomkodniuk.
+
+Ebben a projektben a megjelenítő egy teljesen reszponzív, tiszta webes felület, amelyet a központi Raspberry Pi 5-ön futó Node-RED belső webszervere (`httpStatic`) szolgál ki közvetlenül a helyi hálózaton.
+
+---
+
+### A felület felépítése (5 Fő Modul)
+
+A képernyő strukturáltan, öt funkcionális blokkra tagolódik:
+
+#### 1. 📅 Naptár és Idő (Kalendárium)
+* Pontos digitális időkijelzés (óra, perc, másodperc).
+* Aktuális dátum és nap neve.
+* Hagyományos magyar névnapok automatikus napi kiírása.
+
+#### 2. ⛅ Időjárás és Előrejelzés
+* Helyi, valós idejű időjárási adatok (pillanatnyi hőmérséklet, ikonok, páratartalom, szélsebesség).
+* Időjárás-előrejelzés 2–3 napra előretekintve. 
+> *Megjegyzés:* Mivel a webes elrendezés dinamikusan méretezhető (reszponzív), a kijelző felbontásától és tájolásától függően annyi előrejelzési nap jelenik meg, amennyi a rendelkezésre álló sávban kényelmesen elfér.
+
+#### 3. 🧩 Egyéni HTML Blokk – Szenzorok és Telemetria
+Szabadon konfigurálható beágyazási terület, ahová a felhasználó tetszőleges HTML/JS kódot illeszthet. A BolyaiHome projektben ide integrálódik a Node-RED-del szinkronizált valós idejű mérési adatfolyam:
+* Beltéri belső hőmérséklet és relatív páratartalom.
+* Külső mért hőmérséklet.
+* Pillanatnyi villamosenergia-fogyasztás (az SPM energiamérőből származó összegzett aktuális terhelés).
+
+#### 4. 📝 Határidőnapló és Események
+* A háztartás és az oktatási demonstráció közelgő eseményeinek, teendőinek és riasztásainak listája.
+* Az adatokat nem felhős naptárakból, hanem közvetlenül a helyi **MariaDB** adatbázisból kérdezi le és frissíti, így teljes offline autonómiát élvez.
+
+#### 5. 🖼️ Okos Képkeret (Smart Photo Frame)
+* Diszkrét kép- és grafikamegjelenítő modul.
+* Előre feltöltött képek, iskolai infografikák vagy családi fotók diavetítése üresjárati időszakokban.
+
+![SmartMirorr](../raw/main/mirror/mirror.png)  
+*9. ábra: Okostükör - SmartMirror*
+
+---
+
 [⬅️ Vissza a kezdőlapra](Home) | [Tovább az IoT Hálózathoz ➡️](IoT-Network)
