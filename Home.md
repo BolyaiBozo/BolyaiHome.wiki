@@ -13,7 +13,7 @@ A **BolyaiHome** bemutatófal egy működő okosotthon- és épületautomatizál
 ![BolyaiHome](https://github.com/BolyaiBozo/BolyaiHome/blob/main/doc/BolyaiHome-system.webp)
 ---
 
-## ⚡ 1. Erősáramú hálózat és energiamenedzsment (230 V) 
+## 1. Erősáramú hálózat és energiamenedzsment (230 V) 
 [Power](Power)
 
 A 230 V-os hálózati betáplálást és felügyeletét egy moduláris **Sonoff SPM (Smart Power Meter)** rendszer látja el:
@@ -25,7 +25,7 @@ A 230 V-os hálózati betáplálást és felügyeletét egy moduláris **Sonoff 
 
 ---
 
-## 🧠 2. Központi vezérlés és szerverkörnyezet
+## 2. Központi vezérlés és szerverkörnyezet
 [RasPi](RasPI)
 
 A rendszer magját egy dedikált **Raspberry Pi 5** adja:
@@ -40,7 +40,7 @@ A rendszer magját egy dedikált **Raspberry Pi 5** adja:
 
 ---
 
-## 🌐 3. Hálózati infrastruktúra és IP kiosztás
+## 3. Hálózati infrastruktúra és IP kiosztás
 
 A bemutató panel egy független helyi Wi-Fi / RJ45 útválasztón keresztül üzemel (**SSID:** `BolyaiHome`).
 
@@ -61,7 +61,7 @@ A bemutató panel egy független helyi Wi-Fi / RJ45 útválasztón keresztül ü
 
 ---
 
-## 📡 4. Szenzorhálózat és perifériák
+## 4. Szenzorhálózat és perifériák
 [IoT](IoT)
 
 ### ZigBee alhálózat (Zigbee2MQTT integrációval)
@@ -85,7 +85,7 @@ A bemutató panel egy független helyi Wi-Fi / RJ45 útválasztón keresztül ü
 
 ---
 
-## 🚀 6. Nyitott bővítési pontok (Diákprojektek)
+## 6. Nyitott bővítési pontok (Diákprojektek)
 [Projects](Projects)
 
 A panel moduláris felépítése szándékosan teret hagy az önálló hallgatói fejlesztéseknek és vizsgamunkáknak:
