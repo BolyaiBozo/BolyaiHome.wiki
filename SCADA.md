@@ -1,4 +1,4 @@
-# Felügyelet és Vezérlés (SCADA & HMI) 🖥️
+# Felügyelet és Vezérlés (SCADA & HMI)
 
 A **SCADA** (*Supervisory Control and Data Acquisition*) rendszerek feladata az ipari és épületautomatizálási folyamatok valós idejű monitorozása, a beérkező adatok vizuális megjelenítése és a közvetlen beavatkozás (vezérlés) biztosítása. 
 
@@ -10,7 +10,7 @@ A **BolyaiHome** projektben a SCADA és vizualizációs réteg három egymást k
 
 ---
 <a id="nodered-dashboard"></a>
-## 🌐 1. Webes HMI: Node-RED Dashboard
+## 1. Webes HMI: Node-RED Dashboard
 
 A Node-RED beépített műszerfala a dedikált Wi-Fi hálózaton keresztül érhető el tetszőleges kliensről. A struktúra két fő nézetre tagozódik:
 
@@ -30,7 +30,7 @@ A Node-RED beépített műszerfala a dedikált Wi-Fi hálózaton keresztül érh
 
 ---
 <a id="nextion-hmi"></a>
-## 📟 2. Helyi Kezelőpult: Nextion 3.5" HMI
+## 2. Helyi Kezelőpult: Nextion 3.5" HMI
 
 A fali kezelőfelületet egy **Nextion 3.5" intelligens TFT rezisztív érintőkijelző** valósítja meg, amely közvetlen kétirányú soros vonali (UART/Serial) kapcsolaton kommunikál a Raspberry Pi központtal.
 
@@ -40,7 +40,7 @@ A hagyományos kijelzőkkel ellentétben a Nextion saját fedélzeti mikrokontro
 ### LCARS / Star Trek Design Koncepció
 A kezelőfelület a Star Trek univerzumból jól ismert **LCARS** (*Library Computer Access / Retrieval System*) stílusra épül. A jellegzetes lekerekített keretek, a kontrasztos narancs, sárga, lila és fekete színvilág nemcsak vizuálisan teszi látványossá a demonstrációs panelt a bemutatókon, hanem rendkívül gyorsan áttekinthető, funkcionális csoportosítást is biztosít.
 
-> ℹ️ **Fejlesztési állapot:**  
+> **Fejlesztési állapot:**  
 > A projekt jelenleg funkcionálisan demonstrálható, stabil bemutató állapotban van, de nem tekinthető 100%-ig késznek. A felületek alapstruktúrája kész, a háttérfolyamatok és egyes alrendszerek integrációja folyamatosan bővül.
 
 ---
@@ -65,7 +65,7 @@ A közvetlenül vezérelt világítási körök dedikált panelje.
 * **Középen:** Az **iLamp** RGB LED reflektor színkeverése és fényerőszabályozása.
 * **Jobb oldalon:** A 3 független fehér LED csatorna külön-külön vezérelhető csúszkákkal/kapcsolókkal.
 * **Gyorsgombok / Fényképek:** Előre definiált világítási képek egygombos aktiválása. Az RGB felület **4 egyéni színállás elmentésére képes**.
-  > ⚠️ *Megjegyzés:* Mivel ez a Nextion hardververzió nem tartalmaz háttérelemet (RTC/Battery backup), áramtalanítás esetén a mentett egyéni színek törlődnek, és a rendszer az alapértelmezett beállításokkal indul újra.
+  > *Megjegyzés:* Mivel ez a Nextion hardververzió nem tartalmaz háttérelemet (RTC/Battery backup), áramtalanítás esetén a mentett egyéni színek törlődnek, és a rendszer az alapértelmezett beállításokkal indul újra.
 
 ![Nextion Világítás](../raw/main/nextion/page1-lights-prev.png)  
 *5. ábra: Lighting – RGB reflektor és fehér LED csatornák kezelése*
@@ -106,7 +106,7 @@ A beléptetés és az épületvédelmi szintek központi felülete.
 
 ---
 <a id="smartmirror"></a>
-## 🪞 3. Információs Felület: Okostükör (SmartMirror)
+## 3. Információs Felület: Okostükör (SmartMirror)
 
 A klasszikus SCADA és diszpécseri kezelőfelületeken túl a **BolyaiHome** rendszer része egy diszkrét, lakókörnyezetbe szervesen illeszkedő vizuális információs csatorna: az **Okostükör** modul.
 
@@ -121,27 +121,27 @@ Ebben a projektben a megjelenítő egy teljesen reszponzív, tiszta webes felül
 
 A képernyő strukturáltan, öt funkcionális blokkra tagolódik:
 
-#### 1. 📅 Naptár és Idő (Kalendárium)
+#### 1. Naptár és Idő (Kalendárium)
 * Pontos digitális időkijelzés (óra, perc, másodperc).
 * Aktuális dátum és nap neve.
 * Hagyományos magyar névnapok automatikus napi kiírása.
 
-#### 2. ⛅ Időjárás és Előrejelzés
+#### 2. Időjárás és Előrejelzés
 * Helyi, valós idejű időjárási adatok (pillanatnyi hőmérséklet, ikonok, páratartalom, szélsebesség).
 * Időjárás-előrejelzés 2–3 napra előretekintve. 
 > *Megjegyzés:* Mivel a webes elrendezés dinamikusan méretezhető (reszponzív), a kijelző felbontásától és tájolásától függően annyi előrejelzési nap jelenik meg, amennyi a rendelkezésre álló sávban kényelmesen elfér.
 
-#### 3. 🧩 Egyéni HTML Blokk – Szenzorok és Telemetria
+#### 3. Egyéni HTML Blokk – Szenzorok és Telemetria
 Szabadon konfigurálható beágyazási terület, ahová a felhasználó tetszőleges HTML/JS kódot illeszthet. A BolyaiHome projektben ide integrálódik a Node-RED-del szinkronizált valós idejű mérési adatfolyam:
 * Beltéri belső hőmérséklet és relatív páratartalom.
 * Külső mért hőmérséklet.
 * Pillanatnyi villamosenergia-fogyasztás (az SPM energiamérőből származó összegzett aktuális terhelés).
 
-#### 4. 📝 Határidőnapló és Események
+#### 4. Határidőnapló és Események
 * A háztartás és az oktatási demonstráció közelgő eseményeinek, teendőinek és riasztásainak listája.
 * Az adatokat nem felhős naptárakból, hanem közvetlenül a helyi **MariaDB** adatbázisból kérdezi le és frissíti, így teljes offline autonómiát élvez.
 
-#### 5. 🖼️ Okos Képkeret (Smart Photo Frame)
+#### 5. Okos Képkeret (Smart Photo Frame)
 * Diszkrét kép- és grafikamegjelenítő modul.
 * Előre feltöltött képek, iskolai infografikák vagy családi fotók diavetítése üresjárati időszakokban.
 
@@ -150,4 +150,4 @@ Szabadon konfigurálható beágyazási terület, ahová a felhasználó tetszől
 
 ---
 
-[⬅️ Vissza a kezdőlapra](Home) | [Tovább az IoT Hálózathoz ➡️](IoT-Network)
+[<- Vissza a kezdőlapra](Home) | [Tovább az IoT Hálózathoz ->](IoT-Network)
