@@ -1,10 +1,10 @@
-# IoT Hálózat és Végberendezések 🌐
+# IoT Hálózat és Végberendezések
 
 A **BolyaiHome** projekt perifériahálózata heterogén felépítésű: a vezeték nélküli alacsony fogyasztású érzékelőkhöz **ZigBee 3.0** protokollt, a nagyobb sávszélességet igénylő vagy hálózati táplálású eszközökhöz **Wi-Fi-t**, a dedikált vezérlőkhöz és kezelőfelületekhez pedig **soros vonali (USB2Serial)** kapcsolatot használ.
 
 ---
 
-## 🐝 1. ZigBee Szenzorhálózat
+## 1. ZigBee Szenzorhálózat
 
 A környezeti és biztonsági adatok gyűjtését dedikált, elemes és hálózati ZigBee eszközök végzik. 
 
@@ -28,11 +28,11 @@ A ZigBee hálózat topológiája és a regisztrált eszközök listája közvetl
 
 ---
 
-## 📡 2. Wi-Fi IoT Modulok
+## 2. Wi-Fi IoT Modulok
 
 A dedikált `BolyaiHome` Wi-Fi hálózatra kapcsolódó, önálló logikával felvértezett mikrovezérlős alegységek:
 
-### 🚪 iDoor – Intelligens RFID Beléptető és Környezetérzékelő Modul
+### iDoor – Intelligens RFID Beléptető és Környezetérzékelő Modul
 Önálló működésre képes intelligens ajtókezelő elektronika.
 * **Részletes dokumentáció:** [iDoor Felhasználói Útmutató (PDF)](../blob/main/doc/RFIDBLOCK_felhasznaloi_utm.pdf)
 
@@ -45,7 +45,7 @@ A dedikált `BolyaiHome` Wi-Fi hálózatra kapcsolódó, önálló logikával fe
 
 ---
 
-### 💡 iLamp – Nagyáramú Intelligens LED Vezérlő
+### iLamp – Nagyáramú Intelligens LED Vezérlő
 Dedikált PWM meghajtó világítási körök fokozatmentes fényerő- és színszabályozásához.
 * **Részletes dokumentáció:** [iLamp Felhasználói Útmutató (PDF)](../blob/main/doc/iLamp_felhasznaloi_utm.pdf)
 
@@ -56,16 +56,16 @@ Dedikált PWM meghajtó világítási körök fokozatmentes fényerő- és szín
 
 ---
 
-### 📷 ESP32-CAM Képfeldolgozó Modul
+### ESP32-CAM Képfeldolgozó Modul
 Vezeték nélküli kameramodul, amely valós idejű videófolyamot közvetít az alhálózaton a központi vezérlő felé.
 * **Projekt hivatkozás:** [ESP32-CAM Külső Projekt](https://github.com/espressif/esp32-camera) *(vagy a specifikus repó hivatkozása)*
 * Feladata az ajtó környezetének képi felügyelete, illetve a képkockák átadása a Raspberry Pi 5 AI-2 HAT gyorsítójának (Hailo-10) jövőbeni arcfelismeréshez és behatolásdetektáláshoz.
 
 ---
 
-## 🔌 3. Soros vonali perifériák (USB2Serial)
+## 3. Soros vonali perifériák (USB2Serial)
 
-### 🎛️ Bolyai IoT Modul
+### Bolyai IoT Modul
 A rendszer saját fejlesztésű, univerzális mikrovezérlős vezérlőkártyája:
 * **Elérhetőség és forrásfájlok:** [BolyaiBozo/Bolyai_IoT GitHub repó](https://github.com/BolyaiBozo/Bolyai_IoT)
 * **Aktuális feladata a bemutató panelen:**
@@ -74,11 +74,11 @@ A rendszer saját fejlesztésű, univerzális mikrovezérlős vezérlőkártyáj
 
 ---
 
-### 🖥️ Nextion 3.5" HMI Kijelző
+### Nextion 3.5" HMI Kijelző
 Falra szerelhető, intelligens TFT érintőkijelző, amely közvetlen soros vonali kapcsolaton kommunikál a Raspberry Pi-vel. (később wifi-s lesz)
 * A rendszer dedikált, helyi **SCADA vezérlőpultjaként** üzemel (világítás, fűtés, zár és riasztási állapotok felügyelete).
 * *Részletes felépítés, protokoll és változóleírás:* Lásd a [[SCADA]] oldalt.
 
 ---
 
-[⬅️ Vissza a kezdőlapra](Home) | [Tovább a SCADA oldalra ➡️](SCADA)
+[<- Vissza a kezdőlapra](Home) | [Tovább a SCADA oldalra ->](SCADA)
