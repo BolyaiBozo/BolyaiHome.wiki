@@ -1,5 +1,5 @@
 **Power Management**
-# Erősáramú Rendszer és Energiamenedzsment (Power) ⚡
+# Erősáramú Rendszer és Energiamenedzsment (Power)
 
 A **BolyaiHome** létesítményfelügyeleti rendszerének egyik legkritikusabb eleme az erősáramú fogyasztók kontrollálása, valamint az energiafelhasználás valós idejű monitorozása. 
 
@@ -7,7 +7,7 @@ A korszerű okosotthonok és ipari létesítmények ma már nem pusztán passzí
 
 ---
 
-## 🏗️ Topológia és Fogyasztói Ágak
+## Topológia és Fogyasztói Ágak
 
 Egy tipikus háztartási környezetben a csatornák feloszthatók a legfontosabb fogyasztói csoportok szerint:
 * Dugaszolóaljzatok (általános dugaljak)
@@ -19,7 +19,7 @@ A beépített ipari szintű megoldás ugyanakkor túllép a lakossági méreteke
 
 ---
 
-## 🎛️ Alkalmazott Hardver: Sonoff SPM (Smart Stackable Power Meter)
+## Alkalmazott Hardver: Sonoff SPM (Smart Stackable Power Meter)
 
 A kalapsínre (**DIN-rail**) szerelhető intelligens energiamérő és kapcsoló rendszer két fő komponensből áll: a kommunikációs központból és a relés mérőalegységekből.
 
@@ -43,7 +43,7 @@ A központi **SPM-Main** és a relés **SPM-4Relay** modulok egymás között sz
 
 ---
 
-## ⚙️ Főbb Funkciók a Rendszerben
+## Főbb Funkciók a Rendszerben
 
 1. **Valós idejű telemetria:** Feszültség-, áram- és terhelési adatok folyamatos továbbítása a központi Raspberry Pi 5 felé MQTT protokollon keresztül.
 2. **Kétirányú beavatkozás:** Az ágak távoli vagy automatikus le- és felkapcsolása a Node-RED logikák, a webes kezelőfelület vagy a Nextion HMI érintőkijelző felől.
@@ -54,4 +54,4 @@ A központi **SPM-Main** és a relés **SPM-4Relay** modulok egymás között sz
 
 *A jelenlegi rendszerben a fogyasztókat 75W-os izzók reprezentálják.
 
-[⬅️ Vissza a Kezdőlapra](Home) | [Tovább a Rendszerarchitektúrához ➡️](Architecture)
+[<- Vissza a Kezdőlapra](Home) | [Tovább a Rendszerarchitektúrához ->](Architecture)
