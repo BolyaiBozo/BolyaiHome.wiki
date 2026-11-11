@@ -1,10 +1,10 @@
-# Központi Vezérlőegység: Raspberry Pi 5 🍓
+# Központi Vezérlőegység: Raspberry Pi 5
 
 A **BolyaiHome** rendszer központja egy dedikált, beágyazott központi számítógépként funkcionáló Raspberry Pi 5. Ez a csomópont felel a heterogén hálózatok összefogásáért, az eseményvezérelt logikák futtatásáért, a folyamatos adatbázis-naplózásért és a helyi felügyeleti webszolgáltatások kiszolgálásáért.
 
 ---
 
-## ⚙️ Hardver specifikáció
+## Hardver specifikáció
 
 A bemutató panelen alkalmazott konfiguráció részletes műszaki paraméterei:
 
@@ -19,7 +19,7 @@ A bemutató panelen alkalmazott konfiguráció részletes műszaki paraméterei:
 
 ---
 
-## 🐧 Operációs Rendszer
+## Operációs Rendszer
 
 * **Disztribúció:** Raspberry Pi OS (Debian 12 "Bookworm" alapú, 64-bites rendszerkörnyezet)
 * **Kernel:** 64-bit Linux kernel
@@ -27,29 +27,29 @@ A bemutató panelen alkalmazott konfiguráció részletes műszaki paraméterei:
 
 ---
 
-## 📦 Telepített szolgáltatások és szoftverkörnyezet
+## Telepített szolgáltatások és szoftverkörnyezet
 
-### 🔴 Node-RED
+### Node-RED
 A rendszer eseményvezérelt vezérlőmotorja és integrációs gerince. Vizuális folyamatokon (flow) keresztül kapcsolja össze a szenzoradatokat, reléket, MQTT üzeneteket, adatbázis-műveleteket és a webes dashboardot.
 
-> ⚙️ **Konfigurációs kiegészítés (Okostükör / Static Web):**  
+> **Konfigurációs kiegészítés (Okostükör / Static Web):**  
 > A projekt részeként a Node-RED beépített webszervere statikus fájlkiszolgálóként is működik. A `~/.node-red/settings.js` fájlban beállításra került a `httpStatic` elérési útvonal, így a helyi okostükör (MagicMirror) interfészének `index.html` kezdőlapja közvetlenül elérhető a Node-RED portján (pl. `http://192.168.1.101:1880/`).
 
 ---
 
-### 📡 MQTT Broker (Eclipse Mosquitto)
+### MQTT Broker (Eclipse Mosquitto)
 Könnyűsúlyú, aszinkron pub/sub üzenetközvetítő kiszolgáló. Ez biztosítja a minimális késleltetésű adatcserét a Wi-Fi-s mikrovezérlők (ESP32, modulok), a ZigBee hálózat és a Node-RED között.
 
-> ⚙️ **Konfigurációs kiegészítés:**  
+> **Konfigurációs kiegészítés:**  
 > `/etc/mosquitto/conf.d/` alatt a helyi hálózati (`192.168.1.0/24`) autentikációs és jogosultsági szabályok meghatározása.
 
 ---
 
-### 🐝 Zigbee2MQTT
+### Zigbee2MQTT
 Átjáró szolgáltatás, amely a csatlakoztatott ZigBee koordinátort kezeli. A beérkező ZigBee csomagokat (SNZB-04 ablaknyitás, SNZB-03 mozgás, gombok, Arteco szonda) emberi fogyasztásra alkalmas JSON formátumú MQTT topikokká alakítja és viszont. A koordinátor és a párosított eszközök kezeléséhez egy dedikált beépített webes felülettel (frontend) is rendelkezik.
 
-> 🌐 **Webes felület:** `http://192.168.1.101:8080/`  
-> ⚙️ **Konfigurációs kiegészítés:**  
+> **Webes felület:** `http://192.168.1.101:8080/`  
+> **Konfigurációs kiegészítés:**  
 > A `/opt/zigbee2mqtt/data/configuration.yaml` állományban a használt soros port (`port: /dev/ttyACM0`) és a webes felület engedélyezése található:
 > ```yaml
 > frontend:
@@ -58,21 +58,21 @@ Könnyűsúlyú, aszinkron pub/sub üzenetközvetítő kiszolgáló. Ez biztosí
 
 ---
 
-### 🗄️ MariaDB
+### MariaDB
 Robusztus relációs adatbázis-szerver (SQL). Felelős a mérési adatok (feszültség, áram, kWh az SPM-ből, talajnedvesség, állapotváltozások) perzisztens, strukturált naplózásáért, lehetővé téve a historikus lekérdezéseket és diagramrajzolást.
 
-> ⚙️ **Konfigurációs kiegészítés:**  
+> **Konfigurációs kiegészítés:**  
 > `bolyaihome` adatbázis, külön jogosultságokkal rendelkező IoT felhasználóval (`node_red_user`) és optimalizált táblákkal a telemetriához.
 
 ---
 
-### 🌐 Apache2
+### Apache2
 Nagy teljesítményű HTTP webszerver, amely a rendszer helyi segédprogramjait, a phpMyAdmin felületet, valamint a beléptető rendszer adminisztrációs felületét szolgálja ki.
 
 * **RFID Beléptető Rendszer Admin:** A webes felület, ahol az engedélyezett RFID kártyák/tagek, jogosultságok és a be/kilépési naplók közvetlenül böngészőből menedzselhetők (`http://192.168.1.101/admin/`).
 * **phpMyAdmin elérés:** Az adatbázis közvetlen felügyelete a `http://192.168.1.101/phpmyadmin` címen.
 
-> ⚙️ **Konfigurációs kiegészítés:**  
+> **Konfigurációs kiegészítés:**  
 > Virtuális gazdagépek (VirtualHost) vagy Alias beállítások a `/etc/apache2/sites-available/` könyvtárban az `/admin/` gyökérkönyvtárának és PHP futtatási jogosultságainak konfigurálásához:
 > ```apache
 > Alias /admin /var/www/admin
@@ -85,9 +85,9 @@ Nagy teljesítményű HTTP webszerver, amely a rendszer helyi segédprogramjait,
 
 ---
 
-### 🐘 phpMyAdmin
+### phpMyAdmin
 Webalapú grafikus adminisztrációs felület a MariaDB adatbázisokhoz. Lehetővé teszi a diákok számára az SQL táblák, rekordok, felhasználói jogok és tesztlekérdezések kényelmes, közvetlen kezelését a böngészőből (`http://192.168.1.101/phpmyadmin`).
 
 ---
 
-[⬅️ Vissza a kezdőlapra](Home)
+[<- Vissza a kezdőlapra](Home)
