@@ -53,7 +53,7 @@ A bemutató panel egy független helyi Wi-Fi / RJ45 útválasztón keresztül ü
 | IP-cím | Eszköz megnevezése | Típus / Funkció |
 | :--- | :--- | :--- |
 | `192.168.1.1` | **Router (GW)** | Hálózati átjáró (BolyaiHome) |
-| `192.168.1.101` | **Raspberry Pi 5** | Központi szerver & vezérlő (Wi-Fi) |
+| `192.168.1.101` | **Raspberry Pi 5** | Központi szerver & vezérlő (Wi-Fi) BolyaiPi|
 | `192.168.1.105` | **Sonoff SPM-Main** | 4 csatornás fogyasztásmérő központ |
 | `192.168.1.120` | **iLamp** | Okosvilágítás vezérlőegység |
 | `192.168.1.130` | **iDoor** | Intelligens bejáratkezelő modul |
